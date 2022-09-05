@@ -11,7 +11,7 @@ A majority of producers returning into the market after a recession induced exte
 Most successful producers indulge in continued education, with the knowledge that business is about numbers. To succeed in business, you must invest in something... and it is all a calculated risk.
 My dad once told me, use what you have to get what you need as a basis of getting what you want. And I thought I didn't have much to use, until I did a SWOT analysis. I then concluded that IF I knew all I needed, I would find out all I had, which would help me get all I wanted.
 
-*** A SWOT Analysis is a structured planning method used to evaluate the Strengths, Weaknesses, Opportunities, and Threats of a specific goal. There are entire studies done on the SWOT analysis. This manual is limited in scope so as not to lose its focus.
+A SWOT Analysis is a structured planning method used to evaluate the Strengths, Weaknesses, Opportunities, and Threats of a specific goal. There are entire studies done on the SWOT analysis. This manual is limited in scope so as not to lose its focus.
 
 BASIC STATE OF AN AGENT
 
